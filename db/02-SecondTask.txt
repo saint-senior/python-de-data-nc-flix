@@ -1,4 +1,4 @@
-You are now connected to database "nc_flix" as user "matthew".
+You are now connected to database "nc_flix" as user "qisha".
         avg         
 --------------------
  7.0000000000000000

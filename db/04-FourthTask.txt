@@ -1,4 +1,4 @@
-You are now connected to database "nc_flix" as user "matthew".
+You are now connected to database "nc_flix" as user "qisha".
  location  
 -----------
  Leicester
@@ -17,8 +17,45 @@ You are now connected to database "nc_flix" as user "matthew".
  Manchester
 (7 rows)
 
- city  | stock_count 
--------+-------------
- Leeds |          10
-(1 row)
+ genre_name | genre_count 
+------------+-------------
+ family     |           1
+ fantasy    |           1
+ action     |           3
+ crime      |           1
+ sci_fi     |           2
+(5 rows)
+
+ movie_id |    city    | genre_name 
+----------+------------+------------
+       16 | Birmingham | action
+        9 | Manchester | drama
+       21 | Newcastle  | crime
+       22 | Leeds      | family
+       18 | Birmingham | sci_fi
+       16 | Leeds      | action
+       14 | Birmingham | sci_fi
+       17 | Manchester | comedy
+       16 | Leeds      | sci_fi
+       10 | Manchester | drama
+       17 | Manchester | sci_fi
+        7 | Leeds      | action
+       15 | Leeds      | sci_fi
+       10 | Manchester | crime
+        9 | Manchester | comedy
+       22 | Manchester | family
+       15 | Birmingham | action
+       16 | Birmingham | sci_fi
+       12 | Newcastle  | drama
+       14 | Birmingham | action
+       15 | Birmingham | sci_fi
+        9 | Manchester | crime
+       15 | Leeds      | action
+        7 | Leeds      | fantasy
+        5 | Newcastle  | family
+       18 | Manchester | comedy
+       21 | Leeds      | crime
+       18 | Birmingham | comedy
+       18 | Manchester | sci_fi
+(29 rows)
 

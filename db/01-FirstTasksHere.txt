@@ -1,0 +1,23 @@
+You are now connected to database "nc_flix" as user "matthew".
+               title                
+------------------------------------
+ Todo Sobre Mi Madre
+ Catch Me If You Can
+ The Princess Switch
+ Girl, Interrupted
+ The Fellowship of the Ring
+ Episode IX - The Rise of Skywalker
+(6 rows)
+
+ customer_name 
+---------------
+ Cat
+(1 row)
+
+ customer_name 
+---------------
+ Danika
+ David
+(2 rows)
+
+UPDATE 25

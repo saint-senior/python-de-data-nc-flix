@@ -1,0 +1,44 @@
+You are now connected to database "nc_flix" as user "matthew".
+ count | genre_name 
+-------+------------
+     2 | family
+     3 | comedy
+     1 | fantasy
+     4 | action
+     3 | drama
+     3 | crime
+     5 | sci_fi
+(7 rows)
+
+ round 
+-------
+   6.6
+(1 row)
+
+ movie_id |             title              | release_date | rating | cost | classification 
+----------+--------------------------------+--------------+--------+------+----------------
+       14 | Episode I - The Phantom Menace | 1999-05-19   |      7 | 1.43 | 
+       22 | Toy Story                      | 1995-11-19   |     10 | 1.43 | U
+       23 | Groundhog Day                  | 1993-02-12   |      7 | 1.43 | U
+       25 | Independance Day               | 1996-07-03   |      7 | 0.95 | 15
+(4 rows)
+
+ movie_id |               title                | release_date | rating | cost | classification 
+----------+------------------------------------+--------------+--------+------+----------------
+       16 | Episode IX - The Rise of Skywalker | 2019-12-20   |      3 | 1.19 | 15
+       11 | The Princess Switch                | 2018-11-16   |        | 0.95 | 
+        3 | Todo Sobre Mi Madre                | 2015-08-15   |      5 | 1.19 | 12
+        9 | Catch Me If You Can                | 2003-01-27   |      7 | 1.90 | 15
+       13 | The Fellowship of the Ring         | 2001-12-19   |      9 | 2.38 | 12
+(5 rows)
+
+ movie_id 
+----------
+       13
+(1 row)
+
+ count 
+-------
+     0
+(1 row)
+

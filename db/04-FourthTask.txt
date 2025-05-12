@@ -6,3 +6,19 @@ You are now connected to database "nc_flix" as user "matthew".
  Liverpool
 (3 rows)
 
+  location  
+------------
+ Leeds
+ Newcastle
+ Bolton
+ Birmingham
+ Leicester
+ Liverpool
+ Manchester
+(7 rows)
+
+ city  | stock_count 
+-------+-------------
+ Leeds |          10
+(1 row)
+

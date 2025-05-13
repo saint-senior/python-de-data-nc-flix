@@ -1,0 +1,31 @@
+You are now connected to database "nc_flix" as user "matthew".
+ customer_name |  location  | loyalty_membership_status 
+---------------+------------+---------------------------
+ David         | Leeds      | gold status
+ Joe           | Liverpool  | silver status
+ Verity        | Leicester  | doesn't even go here
+ Cat           | Manchester | silver status
+ Alex          | Manchester | gold status
+ Danika        | Manchester | silver status
+ Vel           | Leeds      | silver status
+ Liam          | Leeds      | doesn't even go here
+ Jim           | Leeds      | silver status
+ Paul C        | Bolton     | gold status
+ Haz           | Bolton     | doesn't even go here
+(11 rows)
+
+ customer_name |           age            |  location  | loyalty_points 
+---------------+--------------------------+------------+----------------
+ Paul C        | 34 years 1 mon 16 days   | Bolton     |            198
+ Haz           | 32 years 10 mons 11 days | Bolton     |              0
+ David         | 32 years 4 mons 14 days  | Leeds      |            202
+ Jim           | 36 years 12 days         | Leeds      |             14
+ Vel           | 36 years 12 days         | Leeds      |             14
+ Liam          | 31 years 7 mons 10 days  | Leeds      |              0
+ Verity        | 28 years 4 mons 6 days   | Leicester  |              0
+ Joe           | 35 years 10 mons 22 days | Liverpool  |             13
+ Alex          | 23 years 10 mons 19 days | Manchester |           1045
+ Danika        | 31 years 3 mons 25 days  | Manchester |             99
+ Cat           | 39 years 6 mons 11 days  | Manchester |             29
+(11 rows)
+

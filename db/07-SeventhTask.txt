@@ -1,0 +1,20 @@
+You are now connected to database "nc_flix" as user "matthew".
+CREATE TABLE
+INSERT 0 4
+               title                | requirements 
+------------------------------------+--------------
+ Episode I - The Phantom Menace     | no
+ Episode IV - A New Hope            | no
+ Back to the Future Part II         | no
+ Highlander                         | no
+ The Care Bears Movie               | no
+ Toy Story                          | no
+ Pulp Fiction                       | no
+ Episode IX - The Rise of Skywalker | no
+ Back to the Future Part II         | yes
+ Taxi Driver                        | no
+ Catch Me If You Can                | no
+ Back to the Future                 | no
+ Girl, Interrupted                  | no
+(13 rows)
+

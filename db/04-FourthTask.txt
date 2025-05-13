@@ -1,4 +1,4 @@
-You are now connected to database "nc_flix" as user "matthew".
+You are now connected to database "nc_flix" as user "qisha".
  location  
 -----------
  Leicester
@@ -19,12 +19,10 @@ You are now connected to database "nc_flix" as user "matthew".
 
  genre_name | genre_count 
 ------------+-------------
- family     |           1
- fantasy    |           1
  action     |           3
- crime      |           1
- sci_fi     |           2
-(5 rows)
+ comedy     |           1
+ sci_fi     |           4
+(3 rows)
 
  movie_id |    city    | genre_name 
 ----------+------------+------------

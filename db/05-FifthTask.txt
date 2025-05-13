@@ -1,4 +1,4 @@
-You are now connected to database "nc_flix" as user "matthew".
+You are now connected to database "nc_flix" as user "qisha".
     city    | total 
 ------------+-------
  Leeds      |     4

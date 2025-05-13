@@ -1,0 +1,15 @@
+You are now connected to database "nc_flix" as user "qisha".
+ store_id |    city    | customer_count 
+----------+------------+----------------
+        1 | Leeds      |              4
+        4 | Birmingham |              1
+(2 rows)
+
+ store_id | avalible_films 
+----------+----------------
+        2 |             11
+        3 |              5
+        4 |             10
+        1 |             10
+(4 rows)
+

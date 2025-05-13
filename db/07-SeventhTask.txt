@@ -1,6 +1,6 @@
-You are now connected to database "nc_flix" as user "matthew".
+You are now connected to database "nc_flix" as user "qisha".
 CREATE TABLE
-INSERT 0 4
+INSERT 0 5
                title                | requirements 
 ------------------------------------+--------------
  Episode I - The Phantom Menace     | no
